@@ -42,8 +42,7 @@ Future Improvements
 - Automated unit testing
 - Graphical user interface
 
-## Author
+# Author
 
-Aishani Parihar
-Computer Science @ Purdue
+Aishani Parihar: Computer Science @ Purdue
 
