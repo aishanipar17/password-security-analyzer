@@ -1,12 +1,12 @@
 # Password Security Analyzer
 
-## Overview
+Overview
 
 A Python-based cybersecurity tool that evaluates
 password strength using rule-based security checks
 and provides feedback on password complexity.
 
-## Features
+Features
 
 - Password length validation
 - Uppercase and lowercase detection
@@ -15,7 +15,7 @@ and provides feedback on password complexity.
 - Password strength classification
 - Hidden password input
 
-## Technologies Used
+Technologies Used
 
 - Python
 - Regular Expressions (Regex)
@@ -29,7 +29,7 @@ Clone the repository and run:
 Enter a fictional password to receive a security
 score and password strength classification.
 
-## Limitations
+Limitations
 
 The current scoring system evaluates password
 complexity but does not guarantee password security
